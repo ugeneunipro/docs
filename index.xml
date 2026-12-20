@@ -11797,12 +11797,16 @@ with support for flexible matching and ambiguity handling.&lt;/p></description><
 &lt;/ul>
 &lt;h2 id="inputoutput-ports">Input/Output Ports&lt;/h2>
 &lt;p>The element has 1 &lt;em>input port&lt;/em>:&lt;/p></description></item><item><title>Multiple Sequence Opening</title><link>https://ugene.net/docs/sequence-view/manipulating-sequence/multiple-sequence-opening/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ugene.net/docs/sequence-view/manipulating-sequence/multiple-sequence-opening/</guid><description>&lt;h1 id="multiple-sequence-opening">Multiple Sequence Opening&lt;/h1>
-&lt;p>To open multiple sequences, use the &lt;em>File-&amp;gt;Open&lt;/em> menu item or the &lt;em>Open&lt;/em> toolbar button. Hold &lt;em>Ctrl&lt;/em> to select several sequences and click the &lt;em>Open&lt;/em> button. The following dialog will appear:&lt;/p>
-&lt;p>&lt;img src="https://ugene.net/docs/images/65929449/65929450.png" alt="">&lt;/p>
-&lt;p>The following parameters are available:&lt;/p>
-&lt;p>&lt;em>Separate sequence mode&lt;/em> - Opens the sequences as separate sequences.&lt;/p>
-&lt;p>&lt;em>Merge sequence mode&lt;/em> - Merges sequences into one sequence with a selected number of unknown symbols between sequences.&lt;/p>
-&lt;p>&lt;em>Join sequences into alignment&lt;/em> - Joins sequences into alignment.&lt;/p></description></item><item><title>Search in Project</title><link>https://ugene.net/docs/basic-functions/search-in-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ugene.net/docs/basic-functions/search-in-project/</guid><description>&lt;h1 id="search-in-project">Search in Project&lt;/h1>
+&lt;h2 id="one-file-containing-multiple-sequences">One file containing multiple sequences&lt;/h2>
+&lt;p>When you open a multi-sequence file such as a FASTA file, UGENE may show the &lt;strong>Sequence Reading Options&lt;/strong> dialog. Use the file preview to identify the sequences, then choose how to open them.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>As separate sequences in sequence viewer&lt;/strong> opens each sequence separately.&lt;/li>
+&lt;li>&lt;strong>Merge sequences into a single sequence to show in sequence viewer&lt;/strong> joins the sequences end to end. Set how many unknown symbols to insert between them (N for nucleotides or X for amino acids).&lt;/li>
+&lt;li>&lt;strong>Join sequences into alignment and open in multiple alignment viewer&lt;/strong> opens the sequences as rows in the alignment editor.&lt;/li>
+&lt;li>&lt;strong>Map reads to a reference sequence&lt;/strong> opens the short-read mapping dialog, where you can choose the reference. This option is available for short sequences when a read aligner is available.&lt;/li>
+&lt;/ul>
+&lt;h2 id="several-sequence-files">Several sequence files&lt;/h2>
+&lt;p>To open multiple sequences, use the &lt;em>File-&amp;gt;Open&lt;/em> menu item or the &lt;em>Open&lt;/em> toolbar button. Hold &lt;em>Ctrl&lt;/em> to select several sequences and click the &lt;em>Open&lt;/em> button. The following dialog will appear:&lt;/p></description></item><item><title>Search in Project</title><link>https://ugene.net/docs/basic-functions/search-in-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ugene.net/docs/basic-functions/search-in-project/</guid><description>&lt;h1 id="search-in-project">Search in Project&lt;/h1>
 &lt;p>Use the search field in the project view to search the entire project:&lt;/p>
 &lt;p>&lt;img src="https://ugene.net/docs/images/65929328/65929329.png" alt="">&lt;/p>
 &lt;p>The length of the search string should not exceed 1000 characters; otherwise, a warning will appear:&lt;/p>
